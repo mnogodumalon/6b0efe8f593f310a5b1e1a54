@@ -1,0 +1,55 @@
+{
+  "version": 1,
+  "pages": [
+    {
+      "slug": "helfer-anmelden-online",
+      "component": "HelferAnmeldenOnline",
+      "title": "Als Helfer anmelden",
+      "endpoints": [
+        {
+          "entity": "schichten",
+          "op": "list",
+          "fields": [
+            "schichtart",
+            "beginn",
+            "ende",
+            "benoetigte_helfer",
+            "parkplaetze",
+            "beschreibung"
+          ],
+          "scope": "r.v_ende >= now()",
+          "scope_description": "zeigt nur Schichten, die noch nicht zu Ende sind",
+          "max_records": 200
+        },
+        {
+          "entity": "helferanmeldungen",
+          "op": "list",
+          "fields": [
+            "schicht",
+            "status",
+            "parkplatz_benoetigt"
+          ],
+          "max_records": 500
+        },
+        {
+          "entity": "helferanmeldungen",
+          "op": "create",
+          "fields": [
+            "schicht",
+            "vorname",
+            "nachname",
+            "handy",
+            "email",
+            "parkplatz_benoetigt",
+            "fruehere_anmeldung",
+            "client_kennung"
+          ],
+          "preset_fields": {
+            "status": "warteliste"
+          },
+          "key_field": "client_kennung"
+        }
+      ]
+    }
+  ]
+}
