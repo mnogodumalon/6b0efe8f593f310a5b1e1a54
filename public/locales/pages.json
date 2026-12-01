@@ -1,0 +1,38 @@
+{
+  "pages": {
+    "en": {
+      "Alle Schichten sind besetzt.": "All shifts are filled.",
+      "Anzeigen": "View",
+      "Filter zurücksetzen": "Reset filter",
+      "Freie Helferplätze": "Open helper spots",
+      "Helfer": "Helpers",
+      "Helfer anmelden": "Register helper",
+      "Helfer erfassen": "Add helper",
+      "Heute startet {0} — {1} fest dabei.": "{0} starts today — {1} confirmed.",
+      "Keine Schicht passt zum Filter.": "No shift matches the filter.",
+      "Lege die erste Schicht an, dann können sich Helfer eintragen.": "Create the first shift so helpers can sign up.",
+      "Nachrücken": "Promote",
+      "Nachrücken lassen": "Promote",
+      "Neue Schicht": "New shift",
+      "Niemand wartet — alle Anmeldungen sind fest.": "Nobody is waiting — all registrations are confirmed.",
+      "Noch keine Anmeldungen.": "No registrations yet.",
+      "Noch keine Schichten angelegt.": "No shifts created yet.",
+      "Parkplätze voll": "Parking full",
+      "Schichten & Besetzung": "Shifts & staffing",
+      "Schichten mit Warteliste": "Shifts with waitlist",
+      "Von der Warteliste nachrücken lassen": "Promote from waitlist",
+      "Warteliste": "Waitlist",
+      "Warteliste nachrücken": "Promote from waitlist",
+      "Zuletzt angemeldet": "Recently registered",
+      "besetzt": "filled",
+      "stehen auf der Warteliste, obwohl in der Schicht noch Plätze frei sind.": "are on the waitlist even though the shift still has open spots.",
+      "{0} auf der Warteliste": "{0} on the waitlist",
+      "{0} könnten von der Warteliste nachrücken.": "{0} could be promoted from the waitlist.",
+      "{0} sucht noch {1} Helfer.": "{0} still needs {1} helpers.",
+      "{0} von {1} Parkplätzen frei": "{0} of {1} parking spots free",
+      "{0} warten auf einen Platz.": "{0} waiting for a spot.",
+      "· {0} frei": "· {0} open"
+    }
+  },
+  "v": 1
+}

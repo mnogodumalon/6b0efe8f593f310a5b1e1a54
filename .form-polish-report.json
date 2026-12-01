@@ -1,0 +1,21 @@
+{
+  "entities": {
+    "Schichten": {
+      "placeholders_set": 5,
+      "defaults_keys": [
+        "beginn",
+        "benoetigte_helfer"
+      ],
+      "computed_keys": [
+        "_schicht_dauer_stunden"
+      ],
+      "reason": "Beginn und Ende bilden ein Datumspaar, daher wird die Schichtdauer in Stunden als virtueller Wert berechnet; es gibt kein Dauerfeld und keinen Preis über applookup."
+    },
+    "Helferanmeldungen": {
+      "placeholders_set": 7,
+      "defaults_keys": [],
+      "computed_keys": [],
+      "reason": "Keine Formel, da die Anmeldung kein Datumspaar und keine Menge mit Preis enthält und die Schicht-Zahlen nur Kapazitäten sind."
+    }
+  }
+}

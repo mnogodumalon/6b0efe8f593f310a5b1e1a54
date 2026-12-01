@@ -1,0 +1,18 @@
+{
+  "SchichtenDialog.tsx": {
+    "beginn": "Wann startet die Schicht?",
+    "ende": "Wann endet die Schicht?",
+    "benoetigte_helfer": "z. B. 4",
+    "parkplaetze": "z. B. 2",
+    "beschreibung": "Aufgaben und Hinweise zur Schicht"
+  },
+  "HelferanmeldungenDialog.tsx": {
+    "schicht": "Welche Schicht?",
+    "vorname": "z. B. Anna",
+    "nachname": "z. B. Müller",
+    "email": "z. B. anna@beispiel.de",
+    "eintragungsdatum": "Wann hat sich die Person eingetragen?",
+    "client_kennung": "z. B. HA-2026-001",
+    "fruehere_anmeldung": "Gibt es eine frühere Anmeldung?"
+  }
+}
